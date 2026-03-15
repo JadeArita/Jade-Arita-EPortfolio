@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Front-End Best Practices – Jade Arita</title>
+  <meta name="description" content="Explore the techniques, tools, and mindsets that define excellent front-end development in 2025." />
+  <meta name="keywords" content="front-end best practices, web performance, accessibility, CSS architecture, JavaScript patterns" />
+  <meta property="og:title" content="Modern Front-End Best Practices – Jade Arita" />
+  <meta property="og:description" content="Techniques and tools that define excellent front-end development today." />
+  <meta property="og:type" content="article" />
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="blog-article">
+
+<!-- Reading Progress -->
+<div class="reading-progress" aria-hidden="true">
+  <div class="reading-progress-fill"></div>
+</div>
+
+<header>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Jade Arita – Home">
+        <img src="images/logo.png" alt="Jade Arita Logo" />
+        <span class="nav-logo-text">JADE ARITA</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+        <a href="resume.pdf" download class="btn-resume">Resume</a>
+        <button class="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="resume.pdf" download>⬇ Download Resume</a>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <!-- Hero -->
+    <div class="article-hero">
+      <img src="images/blog2.jpg" alt="Modern front-end development workspace with code on screen" loading="eager" />
+      <div class="article-hero-overlay">
+        <div class="article-hero-content">
+          <span class="article-category">BEST PRACTICES</span>
+          <h1 class="article-title">Modern Front-End Best Practices</h1>
+          <div class="article-meta">
+            <span><i class="fa-regular fa-user" aria-hidden="true"></i> Jade Arita</span>
+            <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> February 3, 2025</span>
+            <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 7 min read</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article Body -->
+    <div class="article-body reveal">
+
+      <h2>What Does "Best Practice" Actually Mean?</h2>
+      <p style="text-align: justify;">
+        In front-end development, best practices aren't arbitrary rules — they're hard-won lessons from building real products that must perform, scale, and remain maintainable over time. They're about writing code that other developers (and future you) can understand, that loads fast for real users on real networks, and that doesn't break when requirements change.
+      </p>
+      <p style="text-align: justify;">
+        As the web evolves, so do these practices. In 2025, modern front-end development centers on performance, accessibility, clean architecture, and progressive enhancement.
+      </p>
+
+      <h2>1. Write Semantic HTML First</h2>
+      <p style="text-align: justify;">
+        Everything starts with the markup. Semantic HTML gives your content meaning that browsers, search engines, and assistive technologies can understand.
+      </p>
+      <div class="article-callout">
+        "Good HTML is the foundation of a good website. CSS makes it beautiful, JavaScript makes it interactive — but semantic HTML makes it understandable."
+      </div>
+      <p style="text-align: justify;">
+        Avoid excessive <b>div</b> and <b>span</b> soup. Every element you choose communicates intent. A <b>button</b> is fundamentally different from a <b>div</b> with a click handler — it's focusable, activatable by keyboard, and announced properly by screen readers.
+      </p>
+
+      <h2>2. Prioritize Web Performance</h2>
+      <p style="text-align: justify;">
+        Performance is a feature, not an afterthought. Slow websites cost real money — every 100ms of load time can reduce conversions. Concrete performance wins include:
+      </p>
+      <ul>
+        <li>Minimize render-blocking resources — defer or async your scripts</li>
+        <li>Use modern image formats (WebP, AVIF) and lazy loading</li>
+        <li>Leverage browser caching and CDN delivery</li>
+        <li>Keep your CSS lean — remove unused styles</li>
+        <li>Reduce JavaScript bundle size — only ship what you use</li>
+        <li>Use the <code>preload</code> and <code>preconnect</code> resource hints</li>
+      </ul>
+
+      <h3>Core Web Vitals</h3>
+      <p style="text-align: justify;">
+        Google's Core Web Vitals (LCP, FID/INP, and CLS) are measurable signals of user experience quality. Optimizing for these metrics means your site will be faster, more stable, and rank better in search results.
+      </p>
+
+      <h2>3. Design for Accessibility (a11y)</h2>
+      <p style="text-align: justify;">
+        Accessible websites work for everyone — people with visual, motor, cognitive, and hearing differences. Accessibility isn't just an ethical responsibility; it's also legally required in many jurisdictions and improves usability for all users.
+      </p>
+      <ul>
+        <li>Maintain sufficient color contrast ratios (WCAG 2.1 AA minimum)</li>
+        <li>Include <code>alt</code> text on all meaningful images</li>
+        <li>Ensure all interactive elements are keyboard navigable</li>
+        <li>Use ARIA labels where native semantics are insufficient</li>
+        <li>Test with a screen reader periodically</li>
+        <li>Never remove focus outlines — style them if needed, but don't hide them</li>
+      </ul>
+
+      <h2>4. Organize Your CSS Thoughtfully</h2>
+      <p style="text-align: justify;">
+        CSS can quickly become a maintenance nightmare without intentional architecture. Popular approaches include BEM (Block Element Modifier) for naming conventions, utility-first frameworks like Tailwind, or CSS custom properties (variables) for theming.
+      </p>
+      <p style="text-align: justify;">
+        Regardless of the approach, keep these principles in mind: don't repeat yourself, organize by component, use meaningful class names, and document complex or non-obvious rules.
+      </p>
+
+      <h2>5. Write Clean, Maintainable JavaScript</h2>
+      <p style="text-align: justify;">
+        Modern JavaScript doesn't mean using every new feature — it means writing clear, purposeful code. A few principles worth following:
+      </p>
+      <ul>
+        <li>Prefer <code>const</code> over <code>let</code>, and avoid <code>var</code></li>
+        <li>Use descriptive variable and function names</li>
+        <li>Separate concerns — HTML for structure, CSS for presentation, JS for behavior</li>
+        <li>Handle errors gracefully — don't let one bug crash the whole page</li>
+        <li>Comment the "why," not the "what" — the code already shows what</li>
+      </ul>
+
+      <h2>6. Version Control and Code Review</h2>
+      <p style="text-align: justify;">
+        Even solo developers benefit from Git. Commit frequently with meaningful messages, and use branches for features. If working in a team, code reviews catch bugs, spread knowledge, and improve consistency across the codebase.
+      </p>
+      <p style="text-align: justify;">
+        A clean Git history is an asset — it documents why decisions were made and makes debugging history dramatically easier.
+      </p>
+
+      <h2>Conclusion</h2>
+      <p style="text-align: justify;">
+        The best front-end code is code that serves its users well — it loads quickly, works on every device, is accessible to everyone, and can be understood and extended by the next developer who works on it.
+      </p>
+      <p style="text-align: justify;">
+        These practices aren't constraints — they're the craft. Applying them consistently is what distinguishes a developer who writes websites from a developer who builds quality digital products. Keep learning, keep refining, and build things worth using.
+      </p>
+    </div>
+
+    <div class="article-cta-wrap">
+      <a href="blog.html" class="btn btn-primary">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Blog
+      </a>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <a href="index.html" class="footer-logo" aria-label="Jade Arita – Home">
+      <img src="images/logo2.png" alt="Jade Arita Logo" width="68" height="68" />
+      <span class="footer-logo-name">JADE ARITA</span>
+    </a>
+    <nav class="footer-icons" aria-label="Footer social links">
+      <a href="https://www.figma.com/@jadearita" class="footer-icon" aria-label="Figma" target="_blank" rel="noopener"><i class="fa-brands fa-figma"></i></a>
+      <a href="tel:+639475676960" class="footer-icon" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      <a href="mailto:aritacrizzyjade@gmail.com" class="footer-icon" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/jade-arita" class="footer-icon" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/JadeArita" class="footer-icon" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+    </nav>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Jade Arita. All rights reserved.</p></div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="js/script.js"></script>
+</body>
+</html>

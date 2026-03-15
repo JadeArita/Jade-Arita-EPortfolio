@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tips for Building Responsive Websites – Jade Arita</title>
+  <meta name="description" content="A comprehensive guide to building responsive websites that work beautifully on every screen size." />
+  <meta name="keywords" content="responsive web design, CSS media queries, mobile-first, flexbox, CSS grid" />
+  <meta property="og:title" content="Tips for Building Responsive Websites – Jade Arita" />
+  <meta property="og:description" content="Master the art of building websites that look great on every screen size." />
+  <meta property="og:type" content="article" />
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="blog-article">
+
+<!-- Reading Progress -->
+<div class="reading-progress" aria-hidden="true">
+  <div class="reading-progress-fill"></div>
+</div>
+
+<header>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Jade Arita – Home">
+        <img src="images/logo.png" alt="Jade Arita Logo" />
+        <span class="nav-logo-text">JADE ARITA</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+        <a href="resume.pdf" download class="btn-resume">Resume</a>
+        <button class="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="resume.pdf" download>⬇ Download Resume</a>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <!-- Hero -->
+    <div class="article-hero">
+      <img src="images/blog1.jpg" alt="Responsive web design on multiple devices" loading="eager" />
+      <div class="article-hero-overlay">
+        <div class="article-hero-content">
+          <span class="article-category">DESIGN &amp; DEVELOPMENT</span>
+          <h1 class="article-title">Tips for Building Responsive Websites</h1>
+          <div class="article-meta">
+            <span><i class="fa-regular fa-user" aria-hidden="true"></i> Jade Arita</span>
+            <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> January 15, 2025</span>
+            <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 6 min read</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article Body -->
+    <div class="article-body reveal">
+
+      <h2>Why Responsive Design Matters</h2>
+      <p style="text-align:justify;">
+        In today's multi-device world, users access websites from smartphones, tablets, laptops, desktops, and even smart TVs. A responsive website adapts its layout and content to provide an optimal experience regardless of screen size. Building responsively isn't just good practice — it's essential for user retention, SEO performance, and overall credibility.
+      </p>
+      <p style="text-align:justify;">
+        When a site fails to respond to the user's device, it creates friction that leads to high bounce rates and lost opportunities. As front-end developers, our responsibility is to make that first impression count — on every device.
+      </p>
+
+      <h2>1. Start with a Mobile-First Approach</h2>
+      <p style="text-align:justify;">
+        Mobile-first design means writing your base CSS for smaller screens first, then using media queries to add styles for larger screens. This discipline forces you to prioritize the most essential content and interactions, keeping your interface clean and focused.
+      </p>
+      <div class="article-callout">
+        "Design for the smallest screen first, then progressively enhance for larger viewports. This approach naturally produces leaner, faster code."
+      </div>
+      <p style="text-align:justify;">
+        In practice, this means your default styles target phones, and <code>min-width</code> media queries layer on additional complexity as the viewport grows. The result is less CSS overall and better performance on devices that matter most.
+      </p>
+
+      <h2>2. Use Flexible Layouts with CSS Grid and Flexbox</h2>
+      <p>
+        Avoid fixed-width layouts using pixels wherever possible. Instead, embrace flexible units and modern layout tools:
+      </p>
+      <ul>
+        <li><strong>CSS Grid</strong> — ideal for two-dimensional layouts, page structures, and complex grid systems</li>
+        <li><strong>Flexbox</strong> — perfect for one-dimensional alignment, navigation bars, and content distribution</li>
+        <li><strong>Relative units</strong> — use <code>%</code>, <code>em</code>, <code>rem</code>, <code>vw</code>, <code>vh</code>, and <code>clamp()</code> instead of fixed pixels</li>
+      </ul>
+      <p style="text-align:justify;">
+        Combining CSS Grid and Flexbox gives you an incredibly powerful layout toolkit that handles nearly any responsive scenario elegantly.
+      </p>
+
+      <h2>3. Fluid Typography with clamp()</h2>
+      <p style="text-align:justify;">
+        Typography is one of the most overlooked aspects of responsive design. Instead of setting font sizes at multiple breakpoints, use the CSS <code>clamp()</code> function to create fluid type that scales naturally between a minimum and maximum size.
+      </p>
+      <p style="text-align:justify;">
+        For example: <code>font-size: clamp(1rem, 2.5vw, 2rem)</code> will scale smoothly between 16px and 32px depending on viewport width — no media queries needed.
+      </p>
+
+      <h3>Choosing Readable Font Sizes</h3>
+      <p style="text-align:justify;">
+        Body text should never fall below 16px on any device. Headings should be appropriately scaled, and line-height should remain around 1.6–1.8 for comfortable reading across all screen sizes.
+      </p>
+
+      <h2>4. Optimize Images for Every Screen</h2>
+      <p style="text-align:justify;">
+        Images are typically the heaviest assets on a web page. To optimize for responsiveness:
+      </p>
+      <ul>
+        <li>Use the <code>srcset</code> attribute to serve different image sizes based on viewport width</li>
+        <li>Apply <code>max-width: 100%</code> and <code>height: auto</code> to all images</li>
+        <li>Use modern formats like <strong>WebP</strong> for better compression</li>
+        <li>Implement <code>loading="lazy"</code> for images below the fold</li>
+        <li>Consider aspect-ratio CSS property to prevent layout shifts</li>
+      </ul>
+
+      <h2>5. Breakpoints Based on Content, Not Devices</h2>
+      <p style="text-align:justify;">
+        A common mistake is defining breakpoints around specific device dimensions (768px for iPad, 375px for iPhone). A better approach is to let your content dictate where breakpoints should be — resize the browser window slowly and add a breakpoint when the layout starts to look awkward.
+      </p>
+      <p style="text-align:justify;">
+        Typical starting breakpoints are around 480px, 768px, and 1024px, but your project may need different values depending on its complexity.
+      </p>
+
+      <h2>6. Test Early, Test Often</h2>
+      <p style="text-align:justify;">
+        Don't leave responsive testing until the end. Use Chrome DevTools' responsive mode throughout development. Test on real devices whenever possible — touch targets, font rendering, and performance can all behave differently on actual hardware.
+      </p>
+      <p style="text-align:justify;">
+        Also test with different browser zoom levels and system font sizes, as accessibility-conscious users may have custom settings that affect your layout.
+      </p>
+
+      <h2>Conclusion</h2>
+      <p style="text-align:justify;">
+        Building truly responsive websites requires a mindset shift — from thinking in fixed dimensions to embracing fluidity, proportion, and progressive enhancement. Start mobile-first, lean on modern CSS layout tools, optimize your assets, and test continuously.
+      </p>
+      <p style="text-align:justify;">
+        The investment in responsive design pays dividends in user satisfaction, SEO rankings, and the professionalism of your work. These principles form the foundation of every project I build, and I hope they serve you just as well.
+      </p>
+    </div>
+
+    <div class="article-cta-wrap">
+      <a href="blog.html" class="btn btn-primary">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Blog
+      </a>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <a href="index.html" class="footer-logo" aria-label="Jade Arita – Home">
+      <img src="images/logo2.png" alt="Jade Arita Logo" width="68" height="68" />
+      <span class="footer-logo-name">JADE ARITA</span>
+    </a>
+    <nav class="footer-icons" aria-label="Footer social links">
+      <a href="https://www.figma.com/@jadearita" class="footer-icon" aria-label="Figma" target="_blank" rel="noopener"><i class="fa-brands fa-figma"></i></a>
+      <a href="tel:+639475676960" class="footer-icon" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      <a href="mailto:aritacrizzyjade@gmail.com" class="footer-icon" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/jade-arita" class="footer-icon" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/JadeArita" class="footer-icon" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+    </nav>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Jade Arita. All rights reserved.</p></div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="js/script.js"></script>
+</body>
+</html>

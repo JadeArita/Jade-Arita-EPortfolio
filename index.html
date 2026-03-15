@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jade Arita | Front-End Developer</title>
+  <meta name="description" content="Jade Arita is a Front-End Developer building modern, responsive, and user-focused web interfaces." />
+  <meta name="keywords" content="front-end developer, web developer, Jade Arita, HTML, CSS, JavaScript, Figma, portfolio" />
+  <meta property="og:title" content="Jade Arita | Front-End Developer" />
+  <meta property="og:description" content="Building modern, responsive, and user-focused web interfaces." />
+  <meta property="og:type" content="website" />
+<link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Jade Arita – Home">
+<img src="images/logo.png" alt="Jade Arita Logo" />
+        <span class="nav-logo-text">JADE ARITA</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+        <a href="resume.pdf" download class="btn-resume" aria-label="Download Resume PDF">Resume</a>
+        <button class="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="resume.pdf" download>⬇ Download Resume</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ── HERO ── -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-label" aria-label="Available for work">Available for work</div>
+        <p class="hero-greeting">Hello! I'm</p>
+        <h1 class="hero-name" id="hero-heading">JADE ARITA</h1>
+        <p class="hero-tagline">
+          I am a <strong style="color:var(--primary)">Front-end developer</strong>
+          <span id="typing-text"></span>
+        </p>
+        <div class="hero-social" aria-label="Social media links">
+          <a href="https://www.figma.com/@jadearita" class="social-icon" aria-label="Figma" target="_blank" rel="noopener">
+            <i class="fa-brands fa-figma" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/jadearita/" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:aritacrizzyjade@gmail.com" class="social-icon" aria-label="Email">
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+          </a>
+          <a href="tel:+639475676960" class="social-icon" aria-label="Phone">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="hero-cta">
+          <a href="contact.html" class="btn btn-primary">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Hire Me
+          </a>
+          <a href="projects.html" class="btn btn-outline">
+            <i class="fa-solid fa-briefcase" aria-hidden="true"></i> My Projects
+          </a>
+          <a href="resume.pdf" download class="btn btn-ghost">
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Resume
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-img-wrap">
+          <div class="hero-img-circle"></div>
+          <img src="images/hero1.png" alt="Jade Arita" class="hero-img" width="400" height="480" />
+          <div class="hero-badge">
+            <div class="hero-badge-text">Projects Done</div>
+            <div class="hero-badge-num">3+</div>
+          </div>
+          <div class="hero-badge2">
+            <div class="hero-badge2-text">Role</div>
+            <div class="hero-badge2-title">Front-End Dev</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT MINI ── -->
+  <section class="home-about" aria-label="About Me preview">
+    <div class="home-about-inner">
+      <div class="about-img-wrap reveal-left">
+        <img src="images/about1.png" alt="Jade Arita working at a desk" class="about-img" loading="lazy" />
+        <div class="about-img-deco" aria-hidden="true"></div>
+      </div>
+      <div class="reveal-right">
+        <div class="section-tag">ABOUT ME</div>
+        <h2 class="section-title" style="text-align:left;margin-bottom:1.25rem;">
+          Turning ideas into <span>Seamless Front-End</span> Experiences.
+        </h2>
+        <p style="color:var(--text-light);line-height:1.8;margin-bottom:1rem;font-size:1.02rem;text-align:justify;">
+          I love creating beautiful, seamless, and smooth front-end designs. I truly enjoy working with each project and I am passionate about what I do. I am highly motivated to continuously improve my skills by building projects that challenge me, and I look forward to taking on more opportunities that help me grow as a developer.
+        </p>
+        
+        <div class="skill-icons">
+          <div class="skill-icon-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" />
+            <span>Figma</span>
+          </div>
+          <div class="skill-icon-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" />
+            <span>HTML5</span>
+          </div>
+          <div class="skill-icon-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
+            <span>CSS3</span>
+          </div>
+          <div class="skill-icon-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+            <span>JavaScript</span>
+          </div>
+        </div>
+        <a href="about.html" class="btn btn-outline" style="margin-top:2rem;">Learn More About Me →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURED PROJECTS ── -->
+  <section class="featured-projects" aria-labelledby="projects-heading">
+    <div class="section-header reveal">
+      <div class="section-tag">FEATURED WORKS</div>
+      <h2 class="section-title" id="projects-heading">Featured <span>Projects</span></h2>
+      <!-- <p class="section-desc" style="text-align:justify;">This project highlights my skills in building responsive and user-friendly web interfaces using HTML, CSS, and JavaScript. It reflects my growth throughout my web development journey, focusing on clean designs, structured layouts, and smooth user interactions.</p> -->
+    </div>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <article class="project-card reveal">
+        <div class="project-card-img">
+          <img src="images/project1.jpg" alt="CrookieCo." loading="lazy" />
+          <div class="project-card-overlay">
+            <a href="https://jadearita.github.io/CrookieCo./" target="_blank" class="project-card-overlay-link">
+              <div class="project-card-overlay-icon">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">CrookieCo.</h3>
+          <p class="project-card-desc" style="text-align: justify;">A website that serves as a digital storefront where customers can browse and purchase a selection of premium treats and specialty cookie products.</p>
+          <a href="projects.html" class="project-card-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal" style="transition-delay:0.1s">
+        <div class="project-card-img">
+          <img src="images/project2.png" alt="Velour" loading="lazy" />
+          <div class="project-card-overlay">
+            <a href="http://velourperfumes.onlinewebshop.net/login.php" target="_blank" class="project-card-overlay-link">
+              <div class="project-card-overlay-icon">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">Velour</h3>
+          <p class="project-card-desc" style="text-align: justify;">An online fragrance shop and e-commerce platform designed to showcase and sell a variety of exclusive scents.</p>
+          <a href="projects.html" class="project-card-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center">
+      <a href="projects.html" class="btn btn-primary reveal">
+        <i class="fa-solid fa-briefcase" aria-hidden="true"></i> View All Projects
+      </a>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <!-- <section class="testimonials" aria-labelledby="testimonials-heading">
+    <div class="section-header reveal">
+      <div class="section-tag">TESTIMONIALS</div>
+      <h2 class="section-title" id="testimonials-heading">What People <span>Say</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <article class="testimonial-card reveal">
+        <img src="images/avatar1.jpg" alt="Client avatar" class="testimonial-avatar" loading="lazy" />
+        <p class="testimonial-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <div class="testimonial-name">Person 1</div>
+        <div class="testimonial-role">Position, Company</div>
+      </article>
+      <article class="testimonial-card reveal" style="transition-delay:0.1s">
+        <img src="images/avatar2.jpg" alt="Client avatar" class="testimonial-avatar" loading="lazy" />
+        <p class="testimonial-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <div class="testimonial-name">Person 2</div>
+        <div class="testimonial-role">Position, Company</div>
+      </article>
+      <article class="testimonial-card reveal" style="transition-delay:0.2s">
+        <img src="images/avatar3.jpg" alt="Client avatar" class="testimonial-avatar" loading="lazy" />
+        <p class="testimonial-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <div class="testimonial-name">Person 3</div>
+        <div class="testimonial-role">Position, Company</div>
+      </article>
+      <article class="testimonial-card reveal" style="transition-delay:0.3s">
+        <img src="images/avatar4.jpg" alt="Client avatar" class="testimonial-avatar" loading="lazy" />
+        <p class="testimonial-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <div class="testimonial-name">Person 4</div>
+        <div class="testimonial-role">Position, Company</div>
+      </article>
+    </div>
+  </section> -->
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-main">
+    <a href="index.html" class="footer-logo" aria-label="Jade Arita – Home">
+<img src="images/logo2.png" alt="Jade Arita Logo" width="68" height="68" />
+      <span class="footer-logo-name">JADE ARITA</span>
+    </a>
+    <nav class="footer-icons" aria-label="Footer social links">
+      <a href="https://www.figma.com/@jadearita" class="footer-icon" aria-label="Figma" target="_blank" rel="noopener"><i class="fa-brands fa-figma"></i></a>
+      <a href="tel:+639475676960" class="footer-icon" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      <a href="mailto:aritacrizzyjade@gmail.com" class="footer-icon" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/jade-arita" class="footer-icon" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/JadeArita" class="footer-icon" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Jade Arita. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

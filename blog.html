@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog – Jade Arita | Front-End Developer</title>
+  <meta name="description" content="Read Jade Arita's blog on front-end development, responsive design, and web best practices." />
+  <meta name="keywords" content="Jade Arita blog, front-end development tips, responsive web design, JavaScript best practices" />
+  <meta property="og:title" content="Blog – Jade Arita" />
+  <meta property="og:description" content="Front-end development insights and tutorials." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Jade Arita – Home">
+        <img src="images/logo.png" alt="Jade Arita Logo" />
+        <span class="nav-logo-text">JADE ARITA</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+        <a href="resume.pdf" download class="btn-resume">Resume</a>
+        <button class="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="resume.pdf" download>⬇ Download Resume</a>
+  </nav>
+</header>
+
+<main>
+  <section class="blog-page" aria-labelledby="blog-heading">
+    <div class="blog-page-inner">
+      <div class="page-label">INSIGHTS</div>
+      <h1 class="page-title" id="blog-heading">My <span>Blog</span></h1>
+      <p style="color:var(--text-light);font-size:1.05rem;line-height:1.7;max-width:600px;">
+        Sharing thoughts, tips, and insights on front-end development, design, and the ever-evolving web.
+      </p>
+
+      <div class="blog-grid">
+        <article class="blog-card reveal">
+          <a href="blog1.html" aria-label="Read: Tips for Building Responsive Websites">
+            <div class="blog-card-img">
+              <img src="images/blog1.jpg" alt="Responsive web design illustration" loading="lazy" />
+              <div class="blog-card-overlay" aria-hidden="true">
+                <p class="blog-card-overlay-desc">Master the art of building websites that look great on every screen size and device.</p>
+                <span class="blog-card-overlay-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-card-meta">
+                <span class="blog-card-category">DESIGN & DEV</span>
+                <span class="blog-card-date">January 15, 2025</span>
+              </div>
+              <h2 class="blog-card-title">Tips for Building Responsive Websites</h2>
+              <span class="blog-card-read">Read Article <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="blog-card reveal" style="transition-delay:0.15s">
+          <a href="blog2.html" aria-label="Read: Modern Front-End Best Practices">
+            <div class="blog-card-img">
+              <img src="images/blog2.jpg" alt="Modern front-end development workspace" loading="lazy" />
+              <div class="blog-card-overlay" aria-hidden="true">
+                <p class="blog-card-overlay-desc">Explore the techniques and tools that define excellent front-end development today.</p>
+                <span class="blog-card-overlay-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-card-meta">
+                <span class="blog-card-category">BEST PRACTICES</span>
+                <span class="blog-card-date">February 3, 2025</span>
+              </div>
+              <h2 class="blog-card-title">Modern Front-End Best Practices</h2>
+              <span class="blog-card-read">Read Article <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <!-- Testimonials -->
+      <!-- <section class="testimonials" style="margin:0 -5%;padding:60px 5%;" aria-labelledby="test-heading">
+        <div class="section-header reveal">
+          <div class="section-tag">TESTIMONIALS</div>
+          <h2 class="section-title" id="test-heading">What People <span>Say</span></h2>
+        </div>
+        <div class="testimonials-grid" style="max-width:1000px;margin:0 auto;">
+          <article class="testimonial-card reveal">
+            <img src="images/avatar1.jpg" alt="Client avatar" class="testimonial-avatar" loading="lazy" />
+            <p class="testimonial-text" style="text-align: justify;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="testimonial-name">Person 1</div>
+            <div class="testimonial-role">Position, Company</div>
+          </article>
+          <article class="testimonial-card reveal" style="transition-delay:0.1s">
+            <img src="images/avatar2.jpg" alt="Client avatar" class="testimonial-avatar" loading="lazy" />
+            <p class="testimonial-text" style="text-align: justify;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="testimonial-name">Person 2</div>
+            <div class="testimonial-role">Position, Company</div>
+          </article>
+          <article class="testimonial-card reveal" style="transition-delay:0.2s">
+            <img src="images/avatar3.jpg" alt="Client avatar" class="testimonial-avatar" loading="lazy" />
+            <p class="testimonial-text" style="text-align: justify;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="testimonial-name">Person 3</div>
+            <div class="testimonial-role">Position, Company</div>
+          </article>
+          <article class="testimonial-card reveal" style="transition-delay:0.3s">
+            <img src="images/avatar4.jpg" alt="Client avatar" class="testimonial-avatar" loading="lazy" />
+            <p class="testimonial-text" style="text-align: justify;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="testimonial-name">Person 4</div>
+            <div class="testimonial-role">Position, Company</div>
+          </article>
+        </div>
+      </section> -->
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <a href="index.html" class="footer-logo" aria-label="Jade Arita – Home">
+      <img src="images/logo2.png" alt="Jade Arita Logo" width="68" height="68" />
+      <span class="footer-logo-name">JADE ARITA</span>
+    </a>
+    <nav class="footer-icons" aria-label="Footer social links">
+      <a href="https://www.figma.com/@jadearita" class="footer-icon" aria-label="Figma" target="_blank" rel="noopener"><i class="fa-brands fa-figma"></i></a>
+      <a href="tel:+639475676960" class="footer-icon" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      <a href="mailto:aritacrizzyjade@gmail.com" class="footer-icon" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/jade-arita" class="footer-icon" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/JadeArita" class="footer-icon" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+    </nav>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Jade Arita. All rights reserved.</p></div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="js/script.js"></script>
+</body>
+</html>

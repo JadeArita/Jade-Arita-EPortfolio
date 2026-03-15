@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects – Jade Arita | Front-End Developer</title>
+  <meta name="description" content="Explore Jade Arita's web development projects including e-commerce, SaaS, and restaurant websites." />
+  <meta name="keywords" content="Jade Arita, projects, portfolio, web development, front-end" />
+  <meta property="og:title" content="Projects – Jade Arita" />
+  <meta property="og:description" content="Web development projects by Jade Arita." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Jade Arita – Home">
+        <img src="images/logo.png" alt="Jade Arita Logo" />
+        <span class="nav-logo-text">JADE ARITA</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+        <a href="resume.pdf" download class="btn-resume">Resume</a>
+        <button class="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="resume.pdf" download>⬇ Download Resume</a>
+  </nav>
+</header>
+
+<main>
+  <section class="projects-page" aria-labelledby="projects-heading">
+    <div class="projects-page-inner">
+      <div class="page-label">MY WORK</div>
+      <h1 class="page-title" id="projects-heading">MY <span>WORKS</span></h1>
+      <p style="color:var(--text-light);font-size:1.05rem;line-height:1.7;max-width:600px;margin-bottom:0.5rem;">
+        Click on any project to expand and see the full details, screenshots, and links.
+      </p>
+
+      <div class="projects-accordion" role="list">
+
+        <!-- PROJECT 1 -->
+        <article class="project-item reveal" role="listitem">
+          <div class="project-header" role="button" tabindex="0" aria-expanded="false" aria-controls="p1-expand">
+            <img src="images/project1.jpg" alt="CrookieCo." class="project-thumb" loading="lazy" />
+            <h2 class="project-header-title">CrookieCo.</h2>
+            <div class="project-header-tags" aria-label="Technologies used">
+              <span class="tag">Pastry</span>
+              <span class="tag">Artisan</span>
+              <span class="tag">Crookies</span>
+              <span class="tag">E-commerce</span>
+            </div>
+            <div class="project-toggle-icon" aria-hidden="true">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="project-expand" id="p1-expand">
+            <div class="project-expand-inner">
+              <div class="project-expand-grid">
+                <div class="project-desc">
+                  <h4>About This Project</h4>
+                  <p style="text-align:justify;">Crookie Co. is a dynamic e-commerce web application developed to scale business reach and streamline the customer ordering process. The platform features an interactive product gallery where users can click on tiles to view expanded details, manage their selections via a functional shopping cart, and seamlessly finalize orders. Built using HTML, CSS, and JavaScript, the site also includes an inquiry form and comprehensive shop details to ensure a direct and efficient communication line between the business and its clientele.</p>
+                  <h4>Tools Used</h4>
+                  <p>HTML | CSS | JS</p>
+                  <div class="project-links">
+                    <a href="https://jadearita.github.io/CrookieCo./" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-solid fa-globe" aria-hidden="true"></i> Live Demo
+                    </a>
+                    <a href="https://github.com/JadeArita/CrookieCo..git" target="_blank" rel="noopener" class="btn btn-outline btn-sm" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                    </a>
+                  </div>
+                </div>
+                <div>
+                  <div class="gallery-slider" aria-label="Project screenshots">
+                    <div class="gallery-slides">
+                      <div class="gallery-slide">
+                        <img src="images/project1b.png" alt="CrookieCo. screenshot 1" loading="lazy" />
+                      </div>
+                      <div class="gallery-slide">
+                        <img src="images/project1c.png" alt="CrookieCo. screenshot 2" loading="lazy" />
+                      </div>
+                      <div class="gallery-slide">
+                        <img src="images/project1d.png" alt="CrookieCo. screenshot 3" loading="lazy" />
+                      </div>
+                    </div>
+                    <button class="gallery-btn gallery-btn-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="gallery-btn gallery-btn-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="gallery-dots" role="tablist">
+                      <button class="gallery-dot active" aria-label="Image 1" role="tab"></button>
+                      <button class="gallery-dot" aria-label="Image 2" role="tab"></button>
+                      <button class="gallery-dot" aria-label="Image 3" role="tab"></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-item reveal" style="transition-delay:0.1s" role="listitem">
+          <div class="project-header" role="button" tabindex="0" aria-expanded="false" aria-controls="p2-expand">
+            <img src="images/project2.png" alt="Velour" class="project-thumb" loading="lazy" />
+            <h2 class="project-header-title">Velour</h2>
+            <div class="project-header-tags">
+              <span class="tag">Perfume</span>
+              <span class="tag">Luxury</span>
+              <span class="tag">Inventory</span>
+              <span class="tag">System</span>
+            </div>
+            <div class="project-toggle-icon" aria-hidden="true">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="project-expand" id="p2-expand">
+            <div class="project-expand-inner">
+              <div class="project-expand-grid">
+                <div class="project-desc">
+                  <h4>About This Project</h4>
+                  <p style="text-align: justify;">Velour is a sophisticated e-commerce platform dedicated to the online retail of premium perfumes, designed to streamline operations for both customers and business owners. The system features a dual-dashboard architecture: a User Dashboard that allows customers to easily browse scents and track their orders in real-time, and an Admin Dashboard for comprehensive business management. Developed using PHP, HTML, CSS, and JavaScript, the project simplifies the entire sales cycle, from inventory management and sales tracking to a seamless checkout experience.</p>
+                  <h4>Tools Used</h4>
+                  <p>PHP | HTML | CSS | JS</p>
+                  <div class="project-links">
+                    <a href="http://velourperfumes.onlinewebshop.net/login.php" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-solid fa-globe"></i> Live Demo
+                    </a>
+                    <a href="https://github.com/JadeArita/Velour.git" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                  </div>
+                </div>
+                <div>
+                  <div class="gallery-slider">
+                    <div class="gallery-slides">
+                      <div class="gallery-slide"><img src="images/project2b.png" alt="velour screenshot 1" loading="lazy" /></div>
+                      <div class="gallery-slide"><img src="images/project2c.png" alt="velour screenshot 2" loading="lazy" /></div>
+                      <div class="gallery-slide"><img src="images/project2d.png" alt="velour screenshot 3" loading="lazy" /></div>
+                    </div>
+                    <button class="gallery-btn gallery-btn-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="gallery-btn gallery-btn-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="gallery-dots">
+                      <button class="gallery-dot active" aria-label="Image 1"></button>
+                      <button class="gallery-dot" aria-label="Image 2"></button>
+                      <button class="gallery-dot" aria-label="Image 3"></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-item reveal" style="transition-delay:0.2s" role="listitem">
+          <div class="project-header" role="button" tabindex="0" aria-expanded="false" aria-controls="p3-expand">
+            <img src="images/project3.png" alt="Siglo Poblacion thumbnail" class="project-thumb" loading="lazy" />
+            <h2 class="project-header-title">Birthday Invitation Website</h2>
+            <div class="project-header-tags">
+              <span class="tag">Invitation</span>
+              <span class="tag">Birthday</span>
+              <span class="tag">RSVP</span>
+              <span class="tag">Maps</span>
+            </div>
+            <div class="project-toggle-icon" aria-hidden="true">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="project-expand" id="p3-expand">
+            <div class="project-expand-inner">
+              <div class="project-expand-grid">
+                <div class="project-desc">
+                  <h4>About This Project</h4>
+                  <p style="text-align:justify;">This website is a digital birthday invitation designed to share party details online in a simple and interactive way. It allows guests to easily access important event information through a single link. The website includes useful features such as a Google Maps scan for the event location, an online RSVP form for confirming attendance, a countdown timer to the celebration, and other interactive elements to make the invitation more engaging and convenient for guests.</p>
+                  <h4>Tools Used</h4>
+                  <p>HTML | CSS | JS</p>
+                  <div class="project-links">
+                    <a href="https://jadearita.github.io/birthday-invitation/" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-solid fa-globe"></i> Live Demo
+                    </a>
+                    <a href="https://github.com/JadeArita/birthday-invitation.git" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                  </div>
+                </div>
+                <div>
+                  <div class="gallery-slider">
+                    <div class="gallery-slides">
+                      <div class="gallery-slide"><img src="images/project3b.png" alt="Siglo Poblacion screenshot 1" loading="lazy" /></div>
+                      <div class="gallery-slide"><img src="images/project3c.png" alt="Siglo Poblacion screenshot 2" loading="lazy" /></div>
+                      <div class="gallery-slide"><img src="images/project3d.png" alt="Siglo Poblacion screenshot 3" loading="lazy" /></div>
+                    </div>
+                    <button class="gallery-btn gallery-btn-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="gallery-btn gallery-btn-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="gallery-dots">
+                      <button class="gallery-dot active" aria-label="Image 1"></button>
+                      <button class="gallery-dot" aria-label="Image 2"></button>
+                      <button class="gallery-dot" aria-label="Image 3"></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 4 -->
+        <article class="project-item reveal" style="transition-delay:0.3s" role="listitem">
+          <div class="project-header" role="button" tabindex="0" aria-expanded="false" aria-controls="p4-expand">
+            <img src="images/project4.png" alt="Burger and Sauce thumbnail" class="project-thumb" loading="lazy" />
+            <h2 class="project-header-title">Harley's Pet Salon</h2>
+            <div class="project-header-tags">
+              <span class="tag">Pet Salon</span>
+              <span class="tag">Grooming</span>
+              <span class="tag">Animal care</span>
+              <span class="tag">Services</span>
+            </div>
+            <div class="project-toggle-icon" aria-hidden="true">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="project-expand" id="p4-expand">
+            <div class="project-expand-inner">
+              <div class="project-expand-grid">
+                <div class="project-desc">
+                  <h4>About This Project</h4>
+                  <p style="text-align:justify;">This website is a pet salon service website for Harley’s Pet Salon. It presents information about grooming services offered for pets, such as bathing, hair trimming, nail cutting, and other hygiene treatments to keep pets clean and healthy. Pet grooming services typically include bathing, brushing, nail trimming, and coat styling to maintain a pet’s hygiene and appearance. The website is a static website made using HTML, CSS, and JavaScript, which are used to structure the pages, design the layout, and add interactive features.</p>
+                  <h4>Tools Used</h4>
+                  <p>HTML | CSS | JS</p>
+                  <div class="project-links">
+                    <a href="https://jadearita.github.io/Harley-s-Pet-Salon/" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-solid fa-globe"></i> Live Demo
+                    </a>
+                    <a href="https://github.com/JadeArita/Harley-s-Pet-Salon.git" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                  </div>
+                </div>
+                <div>
+                  <div class="gallery-slider">
+                    <div class="gallery-slides">
+                      <div class="gallery-slide"><img src="images/project4a.png" alt="Burger and Sauce screenshot 1" loading="lazy" /></div>
+                      <div class="gallery-slide"><img src="images/project4b.png" alt="Burger and Sauce screenshot 2" loading="lazy" /></div>
+                      <div class="gallery-slide"><img src="images/project4c.png" alt="Burger and Sauce screenshot 3" loading="lazy" /></div>
+                    </div>
+                    <button class="gallery-btn gallery-btn-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="gallery-btn gallery-btn-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="gallery-dots">
+                      <button class="gallery-dot active" aria-label="Image 1"></button>
+                      <button class="gallery-dot" aria-label="Image 2"></button>
+                      <button class="gallery-dot" aria-label="Image 3"></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 5 -->
+        <article class="project-item reveal" style="transition-delay:0.3s" role="listitem">
+          <div class="project-header" role="button" tabindex="0" aria-expanded="false" aria-controls="p5-expand">
+            <img src="images/project 5.png" alt="Burger and Sauce thumbnail" class="project-thumb" loading="lazy" />
+            <h2 class="project-header-title">YD Arita Auto Supply</h2>
+            <div class="project-header-tags">
+              <span class="tag">Automotive</span>
+              <span class="tag">Retail</span>
+              <span class="tag">Auto Parts</span>
+              <span class="tag">Business Showcase</span>
+            </div>
+            <div class="project-toggle-icon" aria-hidden="true">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="project-expand" id="p5-expand">
+            <div class="project-expand-inner">
+              <div class="project-expand-grid">
+                <div class="project-desc">
+                  <h4>About This Project</h4>
+                  <p style="text-align:justify;">YD Arita Auto Supply is a professional business website for an automotive supply store located in Guagua, Pampanga. The site serves as a digital storefront, showcasing a wide range of high-quality car parts, batteries (specifically featuring the Motolite brand), and accessories. It is designed to provide customers with easy access to their product catalog, service offerings, and contact information to bridge the gap between the physical shop and local vehicle owners.</p>
+                  <h4>Tools Used</h4>
+                  <p>HTML | CSS | JS</p>
+                  <div class="project-links">
+                    <a href="https://ydarita.netlify.app/" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-solid fa-globe"></i> Live Demo
+                    </a>
+                    <a href="https://github.com/JadeArita/YD-Arita-Auto-Supply.git" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:0.85rem;padding:0.5rem 1.25rem;">
+                      <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                  </div>
+                </div>
+                <div>
+                  <div class="gallery-slider">
+                    <div class="gallery-slides">
+                      <div class="gallery-slide"><img src="images/project 5.png" alt="Burger and Sauce screenshot 1" loading="lazy" /></div>
+                      <div class="gallery-slide"><img src="images/project5b.png" alt="Burger and Sauce screenshot 2" loading="lazy" /></div>
+                      <div class="gallery-slide"><img src="images/project5c.png" alt="Burger and Sauce screenshot 3" loading="lazy" /></div>
+                    </div>
+                    <button class="gallery-btn gallery-btn-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="gallery-btn gallery-btn-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="gallery-dots">
+                      <button class="gallery-dot active" aria-label="Image 1"></button>
+                      <button class="gallery-dot" aria-label="Image 2"></button>
+                      <button class="gallery-dot" aria-label="Image 3"></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <a href="index.html" class="footer-logo" aria-label="Jade Arita – Home">
+      <img src="images/logo2.png" alt="Jade Arita Logo" width="68" height="68" />
+      <span class="footer-logo-name">JADE ARITA</span>
+    </a>
+    <nav class="footer-icons" aria-label="Footer social links">
+      <a href="https://www.figma.com/@jadearita" class="footer-icon" aria-label="Figma" target="_blank" rel="noopener"><i class="fa-brands fa-figma"></i></a>
+      <a href="tel:+639475676960" class="footer-icon" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      <a href="mailto:aritacrizzyjade@gmail.com" class="footer-icon" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/jade-arita" class="footer-icon" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/JadeArita" class="footer-icon" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+    </nav>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Jade Arita. All rights reserved.</p></div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<script src="js/script.js"></script>
+<script>
+// Keyboard support for accordion
+document.querySelectorAll('.project-header').forEach(header => {
+  header.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      header.click();
+    }
+  });
+});
+</script>
+</body>
+</html>
